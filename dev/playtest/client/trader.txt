@@ -1,0 +1,49 @@
+# A wandering trader arrives: one toast, one bell, the outline for Highlight Seconds, never twice for the same trader.
+cmd time set 6000
+cmd weather clear
+[>=1.21.11] cmd gamerule advance_time false
+[<1.21.11] cmd gamerule doDaylightCycle false
+cmd difficulty peaceful
+cmd gamemode creative @a
+cmd tp @a 0.5 -60 0.5 -90 0
+# every advancement now, so that no "advancement made" toast or chat line covers the screenshots later
+cmd advancement grant @a everything
+java trader_reset 60
+wait 260
+java mod_loaded
+
+cmd summon wandering_trader 7.5 -60 0.5 {NoAI:1b,Silent:1b,PersistenceRequired:1b,Rotation:[90f,0f]}
+wait 25
+java trader_announced 1
+java trader_toast_and_bell
+java trader_outlined
+shot 01_toast
+
+# after the toast: the outline also shows through a wall
+wait 160
+cmd fill 4 -60 -2 4 -57 3 minecraft:stone
+wait 5
+java trader_outlined
+shot 02_outline_through_wall
+cmd fill 4 -60 -2 4 -57 3 minecraft:air
+
+# the same trader walking off and back rings no second time
+cmd tp @e[type=wandering_trader] 7.5 -60 40.5
+wait 30
+cmd tp @e[type=wandering_trader] 7.5 -60 0.5
+wait 30
+java trader_announced 1
+
+# a trader beyond the radius (64) is not announced
+cmd summon wandering_trader 90.5 -60 0.5 {NoAI:1b,Silent:1b,PersistenceRequired:1b}
+wait 40
+java trader_announced 1
+
+# the outline ends after Highlight Seconds: forget the near trader, which is then announced again with 2 seconds
+java trader_reset 2
+wait 25
+java trader_announced 1
+java trader_outlined
+wait 50
+java trader_not_outlined
+shot 03_outline_ended

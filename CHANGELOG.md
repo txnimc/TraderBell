@@ -1,5 +1,5 @@
 # Changelog
 
-## 0.1.0
+## 1.0.0
 
-- First version.
+- A toast, a bell and a one-minute outline when a wandering trader arrives near you.

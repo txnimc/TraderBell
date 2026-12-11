@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "regex": "\\bIdentifier\\b",
+    "to": "ResourceLocation",
+    "when": "<1.21.11"
+  },
+  {
+    "from": "net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader",
+    "to": "net.minecraft.world.entity.npc.WanderingTrader",
+    "when": "<26.1"
+  }
+]

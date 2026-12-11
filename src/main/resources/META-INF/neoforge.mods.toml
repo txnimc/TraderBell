@@ -21,3 +21,17 @@ type = "required"
 versionRange = "[${mc},${mc_next})"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.${id}]]
+modId = "txnilib"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.${id}]]
+modId = "immersivemessages"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "CLIENT"

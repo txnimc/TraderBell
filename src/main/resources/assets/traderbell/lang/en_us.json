@@ -1,3 +1,19 @@
 {
-  "traderbell.name": "Trader Bell"
+  "traderbell.name": "Trader Bell",
+  "traderbell.toast.title.1": "A wandering trader has arrived!",
+  "traderbell.toast.title.2": "You hear the jingle of a trader's bell",
+  "traderbell.toast.title.3": "A merchant wanders into view",
+  "traderbell.toast.title.4": "Fresh wares have come to town",
+  "traderbell.toast.title.5": "A trader and their llamas draw near",
+  "traderbell.toast.title.6": "Someone is selling something nearby",
+  "traderbell.toast.direction": "%s blocks to the %s",
+  "traderbell.toast.here": "Right beside you",
+  "traderbell.direction.north": "north",
+  "traderbell.direction.north_east": "north-east",
+  "traderbell.direction.east": "east",
+  "traderbell.direction.south_east": "south-east",
+  "traderbell.direction.south": "south",
+  "traderbell.direction.south_west": "south-west",
+  "traderbell.direction.west": "west",
+  "traderbell.direction.north_west": "north-west"
 }
