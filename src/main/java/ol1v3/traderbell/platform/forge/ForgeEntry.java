@@ -1,6 +1,5 @@
 package ol1v3.traderbell.platform.forge;
 
-// Forge 1.20.1 (ModDevGradle Legacy). Later versions are NeoForge only.
 //? forge {
 /*import ol1v3.traderbell.TraderBell;
 import ol1v3.traderbell.TraderBellClient;

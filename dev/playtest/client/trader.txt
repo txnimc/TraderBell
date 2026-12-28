@@ -1,4 +1,5 @@
 # A wandering trader arrives: one toast, one bell, the outline for Highlight Seconds, never twice for the same trader.
+until chunks
 cmd time set 6000
 cmd weather clear
 [>=1.21.11] cmd gamerule advance_time false
@@ -13,7 +14,8 @@ wait 260
 java mod_loaded
 
 cmd summon wandering_trader 7.5 -60 0.5 {NoAI:1b,Silent:1b,PersistenceRequired:1b,Rotation:[90f,0f]}
-wait 25
+until java trader_announced 1 within 200
+wait 10
 java trader_announced 1
 java trader_toast_and_bell
 java trader_outlined
@@ -41,7 +43,7 @@ java trader_announced 1
 
 # the outline ends after Highlight Seconds: forget the near trader, which is then announced again with 2 seconds
 java trader_reset 2
-wait 25
+until java trader_announced 1 within 200
 java trader_announced 1
 java trader_outlined
 wait 50

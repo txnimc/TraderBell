@@ -105,7 +105,7 @@ public final class TraderWatch {
             TraderBell.LOG.warn("Sound Id '{}' is not a valid id", config.soundId.get());
             return;
         }
-        SoundEvent sound = SoundEvent.createVariableRangeEvent(id);
+        SoundEvent sound = new SoundEvent(id);
         float pitch = config.soundPitch.get().floatValue(), volume = config.soundVolume.get().floatValue();
         minecraft.getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
         bells++;
