@@ -107,11 +107,7 @@ public final class TraderWatch {
         }
         SoundEvent sound = SoundEvent.createVariableRangeEvent(id);
         float pitch = config.soundPitch.get().floatValue(), volume = config.soundVolume.get().floatValue();
-        //? if >=26.4 {
-        minecraft.getSoundManager().play(SimpleSoundInstance.forUI(net.minecraft.core.Holder.direct(sound), pitch, volume));
-        //?} else {
-        /*minecraft.getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
-        *///?}
+        minecraft.getSoundManager().play(SimpleSoundInstance.forUI(sound, pitch, volume));
         bells++;
     }
 
